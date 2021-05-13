@@ -1,1 +1,3 @@
-Welcome to the homestead wiki!
+Homestead helps to make the entire PHP development experience delightful, including your local development environment. Homestead is a pre-packaged Vagrant box that provides you a wonderful development environment without requiring you to install PHP, a web server, and any other server software on your local machine.
+
+For more information check out the [readme](https://github.com/Torann/homestead/blob/master/readme.md).
