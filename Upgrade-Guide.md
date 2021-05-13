@@ -1,4 +1,4 @@
-## Upgrading To 3.0 From 4.x
+## Upgrading To 4.0 From 3.x
 
 ### Homestead.yaml File
 
