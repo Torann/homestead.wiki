@@ -23,11 +23,7 @@ After updating the Vagrant box, you should run the `bash init.sh` command from t
 > **NOTE** if you do not wish to override your current settings then please review the [Upgrading](#Upgrading) section below.
 
 ```
-// macOS / Linux...
 bash init.sh
-
-// Windows...
-init.bat
 ```
 
 Finally, you will need to regenerate your Homestead virtual machine to utilize the latest Vagrant installation:
