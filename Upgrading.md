@@ -36,7 +36,7 @@ Finally, you will need to regenerate your Homestead virtual machine to utilize t
 vagrant up
 ```
 
-## Upgrading
+## Upgrading from a Preview Version
 
 ### Upgrading To 4.0 From 3.x
 
